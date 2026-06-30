@@ -1,0 +1,16 @@
+{
+  "device": {
+    "id": "DVC-1001",
+    "type": "Sensor"
+  },
+  "timestamp": "2024-05-02T12:34:56.789Z",
+  "country": "USA",
+  "city": "NewYork",
+  "area": "Manhattan",
+  "factory": "FactoryA",
+  "section": "SectionB",
+  "data": {
+    "status": "healthy",
+    "temperature": 23.5
+  }
+}
